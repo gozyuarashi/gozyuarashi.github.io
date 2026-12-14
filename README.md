@@ -1,1 +1,0 @@
-# gozyuarashi.github.io
