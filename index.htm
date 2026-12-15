@@ -1,175 +1,190 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 	<!-- OGP / SNSシェア設定 -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://gozyuarashi.github.io/" />
-  <meta property="og:title" content="五重嵐 - Profile" />
-  <meta property="og:description" content="作者の自己紹介と各種リンク" />
-  <meta property="og:image" content="https://gozyuarashi.github.io/assets/avatar.png" />
-  <meta property="og:site_name" content="五重嵐のプロフページ" />
-  <meta property="og:locale" content="ja_JP" />
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content="https://gozyuarashi.github.io/" />
+	<meta property="og:title" content="五重嵐 - Profile" />
+	<meta property="og:description" content="作者の自己紹介と各種リンク" />
+	<meta property="og:image" content="https://gozyuarashi.github.io/assets/avatar.png" />
+	<meta property="og:site_name" content="五重嵐のプロフページ" />
+	<meta property="og:locale" content="ja_JP" />
 
-  <!-- X (Twitter) カード設定 -->
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:site" content="@Sinterna" />
+	<!-- X (Twitter) カード設定 -->
+	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:site" content="@Sinterna" />
 
-  <title>pageTitle</title>
-  <link rel="stylesheet" href="style.css" />
-  <script src="index.js" defer></script>
+	<title>pageTitle</title>
+	<link rel="stylesheet" href="style.css" />
+	<script src="index.js" defer></script>
 </head>
 <body>
-  <main class="container">
-    <div class="top-bar">
-      <nav class="lang-switcher" aria-label="Language">
-        <button type="button" class="lang-btn" data-lang-btn="ja" aria-pressed="false">日本語</button>
-        <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
-        <button type="button" class="lang-btn" data-lang-btn="ko" aria-pressed="false">한국어</button>
-        <button type="button" class="lang-btn" data-lang-btn="zh-CN" aria-pressed="false">简体中文</button>
-      </nav>
-    </div>
+	<main class="container">
+		<div class="top-bar">
+			<nav class="lang-switcher" aria-label="Language">
+				<button type="button" class="lang-btn" data-lang-btn="ja" aria-pressed="false">日本語</button>
+				<button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+				<button type="button" class="lang-btn" data-lang-btn="ko" aria-pressed="false">한국어</button>
+				<button type="button" class="lang-btn" data-lang-btn="zh-CN" aria-pressed="false">简体中文</button>
+			</nav>
+		</div>
 
-    <header class="profile">
-      <img src="assets/avatar.png" alt="プロフィールアイコン" class="avatar" width="88" height="88" />
-      <h1 class="name" data-i18n="name">name</h1>
-      <p class="bio" data-i18n="bio">bio</p>
-    </header>
+		<header class="profile">
+			<img src="assets/avatar.png" alt="プロフィールアイコン" class="avatar" width="88" height="88" />
+			<h1 class="name" data-i18n="name">name</h1>
+			<p class="bio" data-i18n="bio">bio</p>
+		</header>
 
-    <div class="content-panes">
-      <!-- 左ペイン：リンク集 -->
-      <div class="link-groups">
-        <section class="link-group" aria-labelledby="cat-text-sns">
-          <h2 id="cat-text-sns" class="section-title" data-i18n="catTextSns">catTextSns</h2>
-          <ul class="link-list">
-            <li>
-              <a href="https://x.com/Sinterna" target="_blank" rel="noopener noreferrer" class="link-item">
-                <img src="assets/x.png" alt="" class="link-icon" width="20" height="20" />
-                <span class="link-text">
-                  <span class="link-label" data-i18n="labelX">labelX</span>
-                  <span class="link-note" data-i18n="noteX">noteX</span>
-                </span>
-                <span class="link-handle">@Sinterna</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/sinterna.bsky.social" target="_blank" rel="noopener noreferrer" class="link-item">
-                <img src="assets/bluesky.png" alt="" class="link-icon" width="20" height="20" />
-                <span class="link-text">
-                  <span class="link-label" data-i18n="labelBluesky">labelBluesky</span>
-                  <span class="link-note" data-i18n="noteBluesky">noteBluesky</span>
-                </span>
-                <span class="link-handle">@sinterna.bsky.social</span>
-              </a>
-            </li>
-          </ul>
-        </section>
+		<div class="content-panes">
+			<!-- 左ペイン：リンク集 -->
+			<div class="link-groups">
+				<section class="link-group" aria-labelledby="cat-text-sns">
+					<h2 id="cat-text-sns" class="section-title" data-i18n="catTextSns">catTextSns</h2>
+					<ul class="link-list">
+						<li>
+							<a href="https://x.com/Sinterna" target="_blank" rel="noopener noreferrer" class="link-item">
+								<img src="assets/x.png" alt="" class="link-icon" width="20" height="20" />
+								<span class="link-text">
+									<span class="link-label" data-i18n="labelX">labelX</span>
+									<span class="link-note" data-i18n="noteX">noteX</span>
+								</span>
+								<span class="link-handle">@Sinterna</span>
+							</a>
+						</li>
+						<li>
+							<a href="https://bsky.app/profile/sinterna.bsky.social" target="_blank" rel="noopener noreferrer" class="link-item">
+								<img src="assets/bluesky.png" alt="" class="link-icon" width="20" height="20" />
+								<span class="link-text">
+									<span class="link-label" data-i18n="labelBluesky">labelBluesky</span>
+									<span class="link-note" data-i18n="noteBluesky">noteBluesky</span>
+								</span>
+								<span class="link-handle">@sinterna.bsky.social</span>
+							</a>
+						</li>
+					</ul>
+				</section>
 
-        <section class="link-group" aria-labelledby="cat-illust-sns">
-          <h2 id="cat-illust-sns" class="section-title" data-i18n="catIllustSns">catIllustSns</h2>
-          <ul class="link-list">
-            <li>
-              <a href="https://www.pixiv.net/users/52722825" target="_blank" rel="noopener noreferrer" class="link-item">
-                <img src="assets/pixiv.png" alt="" class="link-icon" width="20" height="20" />
-                <span class="link-text">
-                  <span class="link-label" data-i18n="labelPixiv">labelPixiv</span>
-                  <span class="link-note" data-i18n="notePixiv">notePixiv</span>
-                </span>
-                <span class="link-handle">users/52722825</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://seiga.nicovideo.jp/user/illust/5597961" target="_blank" rel="noopener noreferrer" class="link-item">
-                <img src="assets/niconico.png" alt="" class="link-icon" width="20" height="20" />
-                <span class="link-text">
-                  <span class="link-label" data-i18n="labelNicoSeiga">labelNicoSeiga</span>
-                  <span class="link-note" data-i18n="noteNicoSeiga">noteNicoSeiga</span>
-                </span>
-                <span class="link-handle">illust/5597961</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://chiact.net/profile/sinterna" target="_blank" rel="noopener noreferrer" class="link-item">
-                <img src="assets/chiact.png" alt="" class="link-icon" width="20" height="20" />
-                <span class="link-text">
-                  <span class="link-label" data-i18n="labelChiact">labelChiact</span>
-                  <span class="link-note" data-i18n="noteChiact">noteChiact</span>
-                </span>
-                <span class="link-handle">sinterna</span>
-              </a>
-            </li>
-          </ul>
-        </section>
+				<section class="link-group" aria-labelledby="cat-illust-sns">
+					<h2 id="cat-illust-sns" class="section-title" data-i18n="catIllustSns">catIllustSns</h2>
+					<ul class="link-list">
+						<li>
+							<a href="https://www.pixiv.net/users/52722825" target="_blank" rel="noopener noreferrer" class="link-item">
+								<img src="assets/pixiv.png" alt="" class="link-icon" width="20" height="20" />
+								<span class="link-text">
+									<span class="link-label" data-i18n="labelPixiv">labelPixiv</span>
+									<span class="link-note" data-i18n="notePixiv">notePixiv</span>
+								</span>
+								<span class="link-handle">users/52722825</span>
+							</a>
+						</li>
+						<li>
+							<a href="https://seiga.nicovideo.jp/user/illust/5597961" target="_blank" rel="noopener noreferrer" class="link-item">
+								<img src="assets/niconico.png" alt="" class="link-icon" width="20" height="20" />
+								<span class="link-text">
+									<span class="link-label" data-i18n="labelNicoSeiga">labelNicoSeiga</span>
+									<span class="link-note" data-i18n="noteNicoSeiga">noteNicoSeiga</span>
+								</span>
+								<span class="link-handle">illust/5597961</span>
+							</a>
+						</li>
+						<li>
+							<a href="https://chiact.net/profile/sinterna" target="_blank" rel="noopener noreferrer" class="link-item">
+								<img src="assets/chiact.png" alt="" class="link-icon" width="20" height="20" />
+								<span class="link-text">
+									<span class="link-label" data-i18n="labelChiact">labelChiact</span>
+									<span class="link-note" data-i18n="noteChiact">noteChiact</span>
+								</span>
+								<span class="link-handle">sinterna</span>
+							</a>
+						</li>
+					</ul>
+				</section>
 
-        <section class="link-group" aria-labelledby="cat-request">
-          <h2 id="cat-request" class="section-title" data-i18n="catRequest">catRequest</h2>
-          <ul class="link-list">
-            <li>
-              <a href="https://skeb.jp/@Sinterna" target="_blank" rel="noopener noreferrer" class="link-item">
-                <img src="assets/skeb.png" alt="" class="link-icon" width="20" height="20" />
-                <span class="link-text">
-                  <span class="link-label" data-i18n="labelSkeb">labelSkeb</span>
-                  <span class="link-note" data-i18n="noteSkeb">noteSkeb</span>
-                </span>
-                <span class="link-handle">@Sinterna</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://odaibako.net/u/Sinterna" target="_blank" rel="noopener noreferrer" class="link-item">
-                <img src="assets/odaibako.png" alt="" class="link-icon" width="20" height="20" />
-                <span class="link-text">
-                  <span class="link-label" data-i18n="labelOdaibako">labelOdaibako</span>
-                  <span class="link-note" data-i18n="noteOdaibako">noteOdaibako</span>
-                </span>
-                <span class="link-handle">Sinterna</span>
-              </a>
-            </li>
-          </ul>
-        </section>
+				<section class="link-group" aria-labelledby="cat-request">
+					<h2 id="cat-request" class="section-title" data-i18n="catRequest">catRequest</h2>
+					<ul class="link-list">
+						<li>
+							<a href="https://skeb.jp/@Sinterna" target="_blank" rel="noopener noreferrer" class="link-item">
+								<img src="assets/skeb.png" alt="" class="link-icon" width="20" height="20" />
+								<span class="link-text">
+									<span class="link-label" data-i18n="labelSkeb">labelSkeb</span>
+									<span class="link-note" data-i18n="noteSkeb">noteSkeb</span>
+								</span>
+								<span class="link-handle">@Sinterna</span>
+							</a>
+						</li>
+						<li>
+							<a href="https://odaibako.net/u/Sinterna" target="_blank" rel="noopener noreferrer" class="link-item">
+								<img src="assets/odaibako.png" alt="" class="link-icon" width="20" height="20" />
+								<span class="link-text">
+									<span class="link-label" data-i18n="labelOdaibako">labelOdaibako</span>
+									<span class="link-note" data-i18n="noteOdaibako">noteOdaibako</span>
+								</span>
+								<span class="link-handle">Sinterna</span>
+							</a>
+						</li>
+					</ul>
+				</section>
 
-        <section class="link-group" aria-labelledby="cat-support">
-          <h2 id="cat-support" class="section-title" data-i18n="catSupport">catSupport</h2>
-          <ul class="link-list">
-            <li>
-              <a href="https://sinterna.fanbox.cc/" target="_blank" rel="noopener noreferrer" class="link-item">
-                <img src="assets/fanbox.svg" alt="" class="link-icon" width="20" height="20" />
-                <span class="link-text">
-                  <span class="link-label" data-i18n="labelFanbox">labelFanbox</span>
-                  <span class="link-note" data-i18n="noteFanbox">noteFanbox</span>
-                </span>
-                <span class="link-handle">@sinterna</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.amazon.jp/hz/wishlist/ls/FAVSEMYZ49FF" target="_blank" rel="noopener noreferrer" class="link-item">
-                <img src="assets/amazon.png" alt="" class="link-icon" width="20" height="20" />
-                <span class="link-text">
-                  <span class="link-label" data-i18n="labelWishlist">labelWishlist</span>
-                  <span class="link-note" data-i18n="noteWishlist">noteWishlist</span>
-                </span>
-                <span class="link-handle"></span>
-              </a>
-            </li>
-          </ul>
-        </section>
-      </div>
+				<section class="link-group" aria-labelledby="cat-support">
+					<h2 id="cat-support" class="section-title" data-i18n="catSupport">catSupport</h2>
+					<ul class="link-list">
+						<li>
+							<a href="https://sinterna.fanbox.cc/" target="_blank" rel="noopener noreferrer" class="link-item">
+								<img src="assets/fanbox.svg" alt="" class="link-icon" width="20" height="20" />
+								<span class="link-text">
+									<span class="link-label" data-i18n="labelFanbox">labelFanbox</span>
+									<span class="link-note" data-i18n="noteFanbox">noteFanbox</span>
+								</span>
+								<span class="link-handle">@sinterna</span>
+							</a>
+						</li>
+						<li>
+							<a href="https://www.amazon.jp/hz/wishlist/ls/FAVSEMYZ49FF" target="_blank" rel="noopener noreferrer" class="link-item">
+								<img src="assets/amazon.png" alt="" class="link-icon" width="20" height="20" />
+								<span class="link-text">
+									<span class="link-label" data-i18n="labelWishlist">labelWishlist</span>
+									<span class="link-note" data-i18n="noteWishlist">noteWishlist</span>
+								</span>
+								<span class="link-handle"></span>
+							</a>
+						</li>
 
-      <!-- 右ペイン：Blueskyタイムライン -->
-      <aside class="timeline-pane" aria-labelledby="timeline-heading">
-        <h2 id="timeline-heading" class="section-title" data-i18n="catTimeline">catTimeline</h2>
-        <div class="timeline-box">
+						<li class="link-item link-item--split">
+							<img src="assets/paypal.png" alt="" class="link-icon" width="20" height="20" />
+							<span class="link-text">
+								<span class="link-label" data-i18n="labelPaypal">labelPaypal</span>
+								<span class="link-note" data-i18n="notePaypal">notePaypal</span>
+								<span class="ppam_out" role="group" aria-label="PayPal amount">
+									<a href="https://paypal.me/tnksoft/3usd" target="_blank" rel="noopener noreferrer" class="ppam">$3.0 USD</a>
+									<a href="https://paypal.me/tnksoft/5usd" target="_blank" rel="noopener noreferrer" class="ppam">$5.0 USD</a>
+									<a href="https://paypal.me/tnksoft/10usd" target="_blank" rel="noopener noreferrer" class="ppam">$10.0 USD</a>
+									<a href="https://paypal.me/tnksoft/20usd" target="_blank" rel="noopener noreferrer" class="ppam">$20.0 USD</a>
+								</span>
+							</span>
+							<span class="link-handle">@tnksoft</span>
+						</li>
+					</ul>
+				</section>
+			</div>
+
+			<!-- 右ペイン：Blueskyタイムライン -->
+			<aside class="timeline-pane" aria-labelledby="timeline-heading">
+				<h2 id="timeline-heading" class="section-title" data-i18n="catTimeline">catTimeline</h2>
+				<div class="timeline-box">
 					<!-- BlueskyTimeline Widget -->
 					<bst-widget data-handle="sinterna.bsky.social" data-theme="light" data-width="420px" data-height="800px" data-lang="ja" data-ui="0" data-pin="0" data-rp="1" data-thread="0" data-prof="0"></bst-widget>
 					<script src="https://blueskytimeline.com/v2/timeline.js" type="module" defer></script>
 					<!-- /BlueskyTimeline Widget -->
-        </div>
-      </aside>
-    </div>
+				</div>
+			</aside>
+		</div>
 
-    <footer class="footer">
-      <small data-i18n="copyright">copyright</small>
-    </footer>
-  </main>
+		<footer class="footer">
+			<small data-i18n="copyright">&copy; Gozyuarashi / Designed by <a href="https://www.tnksoft.com/">TNK Software</a></small>
+		</footer>
+	</main>
 </body>
 </html>
